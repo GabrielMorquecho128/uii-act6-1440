@@ -1,0 +1,5 @@
+.env*/
+.venv*/
+venv/
+__pycache__/
+generar_act6_1440.py

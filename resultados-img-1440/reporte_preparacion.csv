@@ -1,0 +1,11 @@
+Categoria,Archivo original,Lectura,Ancho original,Alto original,Ancho preparado,Alto preparado,Valor minimo norm.,Valor maximo norm.,Evaluacion
+trompeta,trompeta1.jpg,OK,640,480,224,224,0.047,0.996,APROBADA
+trompeta,trompeta2.jpg,OK,800,600,224,224,0.055,0.973,APROBADA
+trompeta,trompeta3.jpg,OK,512,384,224,224,0.043,0.973,APROBADA
+trompeta,trompeta4.jpg,OK,720,540,224,224,0.055,0.973,APROBADA
+trompeta,trompeta5.jpg,OK,600,450,224,224,0.059,0.98,APROBADA
+trombon,trombon1.jpg,OK,640,480,224,224,0.043,0.992,APROBADA
+trombon,trombon2.jpg,OK,800,600,224,224,0.051,0.976,APROBADA
+trombon,trombon3.jpg,OK,512,384,224,224,0.051,0.973,APROBADA
+trombon,trombon4.jpg,OK,720,540,224,224,0.059,0.957,APROBADA
+trombon,trombon5.jpg,OK,600,450,224,224,0.051,0.984,APROBADA
